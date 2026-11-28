@@ -920,7 +920,7 @@ function optimalDeflate(data) {
     return deflateSync(data, { level: 9, memLevel: 9, strategy: constants.Z_DEFAULT_STRATEGY });
   }
   const BLOCK = 262144;
-  const MAX_CHAIN = 128;
+  const MAX_CHAIN = 64;
   const head = new Int32Array(32768).fill(-1);
   const prev = new Int32Array(n).fill(-1);
   let inserted = 0;
